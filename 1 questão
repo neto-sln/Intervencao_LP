@@ -1,0 +1,12 @@
+programa{
+função início(){
+// soma de dois números inteiros
+inteiro n1
+inteiro n2
+inteiro soma
+escreva ("Qual o primeiro número? ")
+leia (n1)
+escreva ("Qual o segundo número? ")
+leia (n2)
+soma = n1 + n2
+escreva (" O resultado da soma desses dois números é:" ,soma, " ."
