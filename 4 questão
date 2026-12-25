@@ -1,0 +1,20 @@
+programa {
+  funcao inicio() {
+    real n1
+    real n2
+    real media
+    // soma de duas notas e media delas 
+    escreva ("Qual a primeira nota? ")
+    leia (n1)
+    escreva ("Qual a segunda nota? ")
+    leia (n2)
+    media = (n1 + n2) / 2
+    escreva ("A média dessas duas notas é: " ,media, " .\n")
+    se (media >= 6){
+      escreva ("O aluno está aprovado.")
+    }
+    senao {
+      escreva ("O aluno está reprovado.")
+    }
+  }
+}
