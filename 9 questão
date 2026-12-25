@@ -1,0 +1,20 @@
+programa {
+  funcao inicio() {
+    real a
+    real b
+    // mostrar qual é maior ou igual
+    escreva ("Qual o primeiro número? ")
+    leia (a)
+    escreva ("Qual o segundo número? ")
+    leia (b)
+    se (a > b) {
+      escreva ("O primeiro número é maior.")
+    }
+    senao se (a < b) {
+      escreva ("O segundo número é maior.")
+    }
+    senao {
+        escreva ("Os dois são iguais.")
+      }
+  }
+}
