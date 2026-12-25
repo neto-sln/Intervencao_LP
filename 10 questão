@@ -1,0 +1,23 @@
+programa {
+  funcao inicio() {
+    real a
+    real b
+    real c
+    // mostrar qual é maior
+    escreva ("Qual o primeiro número? ")
+    leia (a)
+    escreva ("Qual o segundo número? ")
+    leia (b)
+    escreva ("Qual o terceiro número? ")
+    leia (c)
+    se (a > b e a > c) {
+      escreva ("O primeiro número é maior.")
+    }
+    senao se (b > c e b > a) {
+      escreva ("O segundo número é maior.")
+    }
+    senao {
+        escreva ("O terceiro número é maior")
+      }
+  }
+}
