@@ -1,0 +1,14 @@
+programa {
+  funcao inicio() {
+    real peso
+    real altura
+    real imc
+    // cálculo do IMC
+    escreva ("Qual a sua altura? (em metros) ")
+    leia (altura)
+    escreva ("Qual o seu peso? (em Kilograma) ")
+    leia (peso)
+    imc = peso / (altura * altura)
+    escreva ("Seu Indice de Massa Corporal é: " ,imc, " .")
+  }
+}
