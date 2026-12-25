@@ -1,0 +1,15 @@
+programa {
+  funcao inicio() {
+    inteiro n
+    inteiro verificar
+    // verificar se número é par ou ímpar
+    escreva ("Qual o número? ")
+    leia (n)
+    se (n % 2 == 0) {
+      escreva ("Número par")
+    }
+    senao {
+      escreva ("Número ímpar")
+    }
+  }
+}
