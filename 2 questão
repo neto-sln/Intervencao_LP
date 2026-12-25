@@ -1,0 +1,14 @@
+programa {
+  funcao inicio() {
+    real base
+    real altura
+    real area
+    // calculo da área de um retângulo usando base e altura em metros
+    escreva ("Qual a medida da base? ")
+    leia (base)
+    escreva ("Qual a medida da altura? ")
+    leia (altura)
+    area = base * altura
+    escreva ("A área desse retângulo é: " ,area, " .")
+  }
+}
