@@ -1,5 +1,5 @@
 programa{
-função início(){
+funcao inicio(){
 // soma de dois números inteiros
 inteiro n1
 inteiro n2
