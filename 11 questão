@@ -1,0 +1,38 @@
+programa {
+  funcao inicio() {
+    real n1
+    real n2
+    real a
+    real s
+    real m
+    real d
+    inteiro opcao
+    escreva ("Qual o primeiro número? ")
+    leia (n1)
+    escreva ("Qual o segundo número? ")
+    leia (n2)
+    escreva ("Escolha a operação:\n 1- soma\n 2- subtração\n 3- multiplicação\n 4- divisão\n")
+    leia (opcao)
+    escolha (opcao){
+      caso 1:
+      a = n1 + n2
+      escreva ("O resultado é: " ,a, " .")
+      pare
+      caso 2:
+      s = n1 - n2
+      escreva ("O resultado é: " ,s, " .")
+      pare
+      caso 3:
+      m = n1 * n2
+      escreva ("O resultado é: " ,m, " .")
+      pare
+      caso 4:
+      se (n2 == 0){
+        escreva ("O segundo número é zero, a operação não pode ser realizada.")
+      }
+      senao{d = n1 / n2
+      escreva ("O resultado é: " ,d, " .")
+      }
+    }
+  }
+}
