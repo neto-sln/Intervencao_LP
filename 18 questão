@@ -1,0 +1,19 @@
+programa {
+  funcao inicio() {
+    real n
+    inteiro q
+    inteiro i
+    real N
+    real media
+    // somar uma quantidade N de notas e mostrar a média
+    escreva ("Qual a quantidade de notas? ")
+    leia (q)
+    para (i = 1; i <= q ; i++){
+      escreva ("Qual a nota " ,i, " ? ")
+      leia (n)
+      N = n + n
+    }
+    media = N / q
+    escreva ("A média é igual a: " ,media, " .")
+  }
+}
