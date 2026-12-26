@@ -1,0 +1,14 @@
+programa {
+  funcao inicio() {
+    inteiro n
+    inteiro i
+    inteiro a
+    // mostrar a soma de 1+1 até chegar em um número escolhido
+    escreva ("Qual o número? ")
+    leia (n)
+    para (i = 1; i < n; i++){
+      a = i + 1
+    escreva (i, "+1=" ,a, "\n")
+    }
+  }
+}
