@@ -1,0 +1,20 @@
+programa {
+  funcao inicio() {
+    inteiro idade
+    // ler uma idade e dizer se é: criança, adolescente, adulto ou idoso
+    escreva ("Qual a idade a ser analizada? ")
+    leia (idade)
+    se (idade <= 12){
+      escreva ("Criança")
+    }
+    se (idade > 12 e idade <= 17){
+      escreva ("Adolescente")
+    }
+    se (idade >= 18 e idade <= 59){
+      escreva ("adulto")
+    }
+    se (idade >= 60){
+      escreva ("Idoso")
+    }
+  }
+}
