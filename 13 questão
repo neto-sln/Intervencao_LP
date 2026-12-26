@@ -1,0 +1,24 @@
+programa {
+  funcao inicio() {
+    real valor
+    real pagamento
+    real c1
+    real c2
+    // subtrair valor por pagamento se sobrar do pagamento falar o valor do troco, se faltar dizer quanto falta
+    escreva ("Qual o valor da compra? ")
+    leia (valor)
+    escreva ("Quanto o cliente pagou? ")
+    leia (pagamento)
+    se (pagamento < valor){
+      c1 = valor - pagamento
+      escreva ("O valor que está faltando da pagamento é: " ,c1, " .")
+    }
+    se (pagamento > valor){
+      c2 = pagamento - valor
+      escreva ("O troco é no valor de: " ,c2, " .")
+    }
+    se (pagamento == valor){
+      escreva ("O pagamento está de acordo com o valor.")
+    }
+    }
+}
