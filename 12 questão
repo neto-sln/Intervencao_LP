@@ -1,0 +1,18 @@
+programa {
+  funcao inicio() {
+    real valor
+    real desconto
+    real valord
+    // compra acima de 100 10% de desconto, tem que exibir o valor final
+    escreva ("Qual o valor total da compra? ")
+    leia (valor)
+    se (valor > 100){
+      desconto = valor * 0.10
+      valord = valor - desconto
+      escreva ("Cliente ganhou 10% de desconto sua compra ficou no valor de: " ,valord, " .")
+    }
+    senao{
+      escreva ("O valor da compra ficou: " ,valor, ".")
+    }
+  }
+}
