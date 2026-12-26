@@ -6,7 +6,7 @@ programa {
     // mostrar a tabuada de 1 a 10 de um número usando para
     escreva ("Qual o número? ")
     leia (n)
-    para (i = 0; i <= 10; i++){
+    para (i = 1; i <= 10; i++){
       m = n * i
     escreva (n, "x" ,i, "=" ,m, "\n")
     }
