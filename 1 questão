@@ -9,6 +9,6 @@ leia (n1)
 escreva ("Qual o segundo número? ")
 leia (n2)
 soma = n1 + n2
-escreva ("O resultado da soma desses dois números é:" ,soma, " ."
+escreva ("O resultado da soma desses dois números é: " ,soma, " .")
 }
 }
