@@ -3,7 +3,7 @@ programa {
     real n
     inteiro q
     inteiro i
-    real N
+    real N = 0
     real media
     // somar uma quantidade N de notas e mostrar a média
     escreva ("Qual a quantidade de notas? ")
@@ -11,7 +11,7 @@ programa {
     para (i = 1; i <= q ; i++){
       escreva ("Qual a nota " ,i, " ? ")
       leia (n)
-      N = n + n
+      N = N + n
     }
     media = N / q
     escreva ("A média é igual a: " ,media, " .")
