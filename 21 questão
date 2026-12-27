@@ -1,0 +1,23 @@
+programa {
+  funcao inicio() {
+    real total
+    real c1
+    real c2
+    real suco
+    real salgado
+    inteiro qsa
+    inteiro qsu
+    escreva ("Qual o valor do salgado? ")
+    leia (salgado)
+    escreva ("Qual o valor do suco? ")
+    leia (suco)
+    escreva ("Qual o quantidade de salgados? ")
+    leia (qsa)
+    escreva ("Qual o quantidade de sucos? ")
+    leia (qsu)
+    c1 = salgado * qsa
+    c2 = suco * qsu
+    total = c1 + c2
+    escreva ("O total a ser pago é: " ,total, " reais")
+  }
+}
