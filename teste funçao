@@ -1,0 +1,16 @@
+programa {
+  funcao inicio() {
+    cadeia marca
+    escreva ("Qual marca de creatina você toma? ")
+    leia(marca)
+    marcacreatina (marca)
+  }
+  funcao marcacreatina (cadeia marca){
+    se (marca != "Dark Lab"){
+      escreva (marca, " é paia.")
+    }
+    senao{
+      escreva ("Parabéns sua marca de creatina é a melor de todo o mundo " ,marca, " .")
+    }
+  }
+}
