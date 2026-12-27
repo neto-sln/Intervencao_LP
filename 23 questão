@@ -1,0 +1,15 @@
+programa {
+  funcao inicio() {
+    real passagem
+    real Passagem
+    inteiro dias
+    real total
+    escreva ("Qual o valor de cada passagem? ")
+    leia (passagem)
+    Passagem = passagem * 2
+    escreva ("Qual a quantidade de dias que você foi a escola esse mês? ")
+    leia (dias)
+    total = Passagem * dias 
+    escreva ("O total em passagens esse mês foi de: " ,total, " reais")
+  }
+}
