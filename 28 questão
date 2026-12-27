@@ -1,0 +1,18 @@
+programa {
+  funcao inicio() {
+    real gasolina
+    real alcool
+    real valor
+    escreva ("Qual o valor da gasolina? ")
+    leia (gasolina)
+    escreva ("Qual o valor do álcool? ")
+    leia (alcool)
+    valor = gasolina * 0.70
+    se (alcool < valor){
+      escreva("Compensa comprar o alcool")
+    }
+    senao{
+      escreva ("Não compensa comprar o alcool")
+    }
+  }
+}
