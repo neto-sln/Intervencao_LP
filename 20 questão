@@ -1,0 +1,19 @@
+programa {
+  funcao inicio() {
+    real n1
+    real n2
+    real media2
+    escreva ("Qual a primeira nota? ")
+    leia (n1)
+    escreva ("Qual a seunda nota? ")
+    leia (n2)
+    media (n1,n2)
+    media2 = (n1 + n2) / 2
+    escreva ("Sua média é: " ,media2, " .")
+  }
+  funcao real media (real n1, real n2){
+    escreva ("Sua nota 1 é: " ,n1, " .\n")
+    escreva ("Sua nota 2 é: " ,n2, " .\n")
+    retorne (n1 + n2) / 2
+  }
+}
