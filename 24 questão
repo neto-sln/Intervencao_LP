@@ -1,0 +1,13 @@
+programa {
+  funcao inicio() {
+    inteiro bateria
+    escreva ("Qual o valor da bateria de seu celular? ")
+    leia (bateria)
+    se (bateria < 20){
+      escreva ("Coloque para carregar")
+    }
+    senao{
+      escreva ("Bateria ok")
+    }
+  }
+}
