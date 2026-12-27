@@ -1,0 +1,11 @@
+programa {
+  funcao inicio() {
+    cadeia nome
+    escreva ("Qual o seu nome? ")
+    leia (nome)
+    saudacao (nome)
+  }
+ funcao saudacao (cadeia nome){
+    escreva ("Seja bem vindo " ,nome, " .")
+  }
+}
