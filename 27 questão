@@ -1,0 +1,16 @@
+programa {
+  funcao inicio() {
+    cadeia ocupacao
+    inteiro idade
+    escreva ("Qual a ocupação da pessoa? ")
+    leia (ocupacao)
+    escreva ("Qual a idade da pessoa? ")
+    leia (idade)
+    se (idade >= 60 ou ocupacao == "estudante"){
+      escreva ("A pessoa paga meia entrada.")
+    }
+    senao{
+      escreva ("A pessoa paga uma entrada inteira.")
+    }
+  }
+}
