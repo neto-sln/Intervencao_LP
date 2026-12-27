@@ -30,9 +30,13 @@ programa {
       se (n2 == 0){
         escreva ("O segundo número é zero, a operação não pode ser realizada.")
       }
-      senao{d = n1 / n2
+      senao{
+      d = n1 / n2
       escreva ("O resultado é: " ,d, " .")
       }
+      caso contrario:
+      escreva ("Resposta não compativel")
+
     }
   }
 }
