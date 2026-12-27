@@ -1,0 +1,18 @@
+programa {
+  funcao inicio() {
+    real pizza
+    inteiro pessoas
+    inteiro quantidade
+    real valorpracada
+    real total
+    escreva ("Qual a quantidade de pessoas? ")
+    leia (pessoas)
+    escreva ("Qual o valor de cada pizza? ")
+    leia (pizza)
+    escreva ("Qual a quantidade de pizzas? ")
+    leia (quantidade)
+    total = pizza * quantidade
+    valorpracada = total / pessoas
+    escreva ("Cada um deve pagar: " ,valorpracada, " reais")
+  }
+}
