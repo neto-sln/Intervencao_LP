@@ -1,0 +1,22 @@
+programa {
+  funcao inicio() {
+    inteiro i
+    inteiro q
+    real valor
+    real total= 0
+    real maior 
+    maior = 0
+    escreva("Qual a quanidade de produtos? ")
+    leia (q)
+    para (i = 1; i <= q; i++){
+      escreva ("Qual o valor do produto " ,i, " ? ")
+      leia (valor)
+      total = total + valor
+      se (valor > maior){
+        maior = valor
+      }
+    }
+    escreva ("O total da compra é: " ,total, " .\n")
+    escreva("O maaior valor foi: ",maior, " .")
+  }
+}
