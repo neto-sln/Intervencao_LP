@@ -1,0 +1,20 @@
+programa {
+  funcao inicio() {
+    inteiro aulas
+    inteiro faltas
+    real porcentagem
+    real total
+    escreva ("Quantas aulas tiveram nesse semestre? ")
+    leia (aulas)
+    escreva ("Quantas aulas o aluno faltou? ")
+    leia (faltas)
+    porcentagem = aulas * 0.75
+    total = aulas - porcentagem
+    se (faltas > total){
+      escreva ("O aluno foi reprovado por faltas.")
+    }
+    senao{
+      escreva ("O aluno foi aprovado.")
+    }
+  }
+}
