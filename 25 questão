@@ -1,0 +1,18 @@
+programa {
+  funcao inicio() {
+    real qinternet
+    real uinternet
+    real resto
+    escreva ("Qual a quantidade de internet do plano? ")
+    leia (qinternet)
+    escreva ("Qual a quantidade de internet que você já usou? ")
+    leia (uinternet)
+    se (uinternet < qinternet){
+      resto = qinternet - uinternet
+      escreva (resto, " Gb, essa é a quantidade de internet que você ainda tem.")
+    }
+    senao{
+      escreva ("A internet acabou.")
+    }
+  }
+}
