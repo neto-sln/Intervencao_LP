@@ -13,11 +13,23 @@ programa {
     se (a > b e a > c) {
       escreva ("O primeiro número é maior.")
     }
-    senao se (b > c e b > a) {
+    se (b > c e b > a) {
       escreva ("O segundo número é maior.")
     }
-    senao {
+    se (c > b e c > a){
         escreva ("O terceiro número é maior")
       }
+      senao se (a == b e b == c e c == a) {
+      escreva ("Todos os números são iguais")
+    }
+    senao se (a == b){
+      escreva ("O primeiro e segundo números são iguais")
+    }
+    senao se(a == c){
+      escreva ("O primeiro e terceiro números são iguais")
+    }
+    senao se (b == c){
+      escreva ("O segundo e terceiro números são iguais")
+    }
   }
 }
